@@ -79,7 +79,7 @@ body {
 })();
 
 // Base CDN path pointing directly to your specific repo branch
-const CDN_BASE = 'https://cdn.jsdelivr.net/gh/thoochso-a11y/repofcps@main';
+const CDN_BASE = 'https://cdn.jsdelivr.net/gh/thoochso-a11y/svg@main';
 
 const headNodes = [
   { tag: 'meta', attrs: { charset: 'UTF-8' } },
